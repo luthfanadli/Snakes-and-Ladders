@@ -54,3 +54,48 @@
 .pawn {
   font-size: 1.2rem;
 }
+
+/* Controls */
+.controls {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.controls__input {
+  width: 50px;
+  padding: 4px;
+  font-size: 1rem;
+  text-align: center;
+}
+
+.controls__btn {
+  padding: 6px 16px;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+/* Status */
+.status {
+  font-size: 1.1rem;
+}
+
+.status--win {
+  font-weight: bold;
+  color: green;
+}
+
+/* Message */
+.message {
+  font-size: 0.9rem;
+  color: #666;
+  min-height: 1.2em;
+}
+
+.message--snake {
+  color: red;
+}
+
+.message--ladder {
+  color: green;
+}
